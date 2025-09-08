@@ -1,0 +1,17 @@
+{
+    "sqltools.connections": [
+        {
+            "previewLimit": 50,
+            "driver": "SQLite",
+            "name": "library",
+            "database": "${workspaceFolder:online library}/C:\\Users\\Student15\\Desktop\\база данных ддв\\online library"
+        },
+        {
+            "previewLimit": 50,
+            "driver": "SQLite",
+            "name": "libary",
+            "database": "${workspaceFolder:online library}/C:\\Users\\Student15\\Desktop\\база данных ддв\\online library"
+        }
+    ],
+    "sqltools.useNodeRuntime": true
+}
